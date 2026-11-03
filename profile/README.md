@@ -11,7 +11,7 @@
 
 <br><br>
 
-Kaelix é um ecossistema de produtos e ferramentas modernas, criado para desenvolvedores,
+Khaeryn é um ecossistema de produtos e ferramentas modernas, criado para desenvolvedores,
 equipes e empresas que buscam produtividade, qualidade e performance.
 
 </div>
@@ -24,9 +24,7 @@ equipes e empresas que buscam produtividade, qualidade e performance.
 <tr>
 <td width="220">
 
-<img src="assets/products/ui.svg" width="18" />
-
-<strong>Khaeryn UI</strong><br> <img src="https://img.shields.io/badge/em%20desenvolvimento-DC2626?style=flat-square" />
+<strong>Khaeryn UI</strong><br> <img src="https://img.shields.io/badge/Finalizado-88e788?style=flat-square" />
 
 </td>
 
@@ -40,9 +38,7 @@ Biblioteca de componentes React moderna e acessível.
 <tr>
 <td>
 
-<img src="assets/products/starter.svg" width="18" />
-
-<strong>Khaeryn Starter</strong><br> <img src="https://img.shields.io/badge/em%20planejamento-4B4B55?style=flat-square" />
+<strong>Khaeryn Starter</strong><br> <img src="https://img.shields.io/badge/em%20desenvolvimento-DC2626?style=flat-square" />
 
 </td>
 
@@ -55,8 +51,6 @@ Template React com o Khaeryn UI pré-configurado para iniciar novos projetos rap
 
 <tr>
 <td>
-
-<img src="assets/products/flow.svg" width="18" />
 
 <strong>Khaeryn Flow</strong><br> <img src="https://img.shields.io/badge/em%20planejamento-4B4B55?style=flat-square" />
 
@@ -72,8 +66,6 @@ Plataforma para gestão de projetos, tarefas e colaboração entre equipes.
 <tr>
 <td>
 
-<img src="assets/products/finance.svg" width="18" />
-
 <strong>Khaeryn Finance</strong><br> <img src="https://img.shields.io/badge/em%20planejamento-4B4B55?style=flat-square" />
 
 </td>
@@ -87,8 +79,6 @@ Solução para controle financeiro pessoal e empresarial.
 
 <tr>
 <td>
-
-<img src="assets/products/mesh.svg" width="18" />
 
 <strong>Khaeryn Mesh</strong><br> <img src="https://img.shields.io/badge/em%20planejamento-4B4B55?style=flat-square" />
 
@@ -104,7 +94,7 @@ Comunicação offline para cenários de emergência e conectividade limitada.
 
 ---
 
-## <img src="https://skillicons.dev/icons?i=dotnet&theme=dark" width="25" /> Tecnologias
+## Tecnologias
 
 <div align="center">
 
