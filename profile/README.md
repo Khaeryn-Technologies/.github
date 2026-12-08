@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo-azul.png" alt="Khaeryn" width="340" />
+<img src="assets/banner.png" alt="Khaeryn" width="340" />
 
 <br><br>
 
@@ -38,13 +38,27 @@ Biblioteca de componentes React moderna e acessível.
 <tr>
 <td>
 
-<strong>Khaeryn Starter</strong><br> <img src="https://img.shields.io/badge/em%20desenvolvimento-DC2626?style=flat-square" />
+<strong>Khaeryn Starter</strong><br> <img src="https://img.shields.io/badge/Finalizado-88e788?style=flat-square" />
 
 </td>
 
 <td>
 
 Template React com o Khaeryn UI pré-configurado para iniciar novos projetos rapidamente.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+<strong>Khaeryn Finance</strong><br> <img src="https://img.shields.io/badge/em%20desenvolvimento-DC2626?style=flat-square" />
+
+</td>
+
+<td>
+
+Solução para controle financeiro pessoal e empresarial.
 
 </td>
 </tr>
@@ -59,20 +73,6 @@ Template React com o Khaeryn UI pré-configurado para iniciar novos projetos rap
 <td>
 
 Plataforma para gestão de projetos, tarefas e colaboração entre equipes.
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-<strong>Khaeryn Finance</strong><br> <img src="https://img.shields.io/badge/em%20planejamento-4B4B55?style=flat-square" />
-
-</td>
-
-<td>
-
-Solução para controle financeiro pessoal e empresarial.
 
 </td>
 </tr>
